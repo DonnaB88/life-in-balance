@@ -1,4 +1,4 @@
-const CACHE='lib-v56-hosting-1';
+const CACHE='lib-v56-mobile-1';
 const ROOT=new URL('./',self.location.href);
 const ASSETS=['./','./index.html','./manifest.webmanifest'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(x=>new Request(x,{cache:'reload'}))))));
